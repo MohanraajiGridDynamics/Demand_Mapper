@@ -1,0 +1,31 @@
+========================================
+AZURE OPENAI CONFIGURATION GUIDE
+========================================
+
+You need to add these values to your .env file:
+
+1. AZURE_OPENAI_API_KEY
+   - Your Azure OpenAI API key
+   - Find it in Azure Portal > Your OpenAI Resource > Keys and Endpoint
+
+2. AZURE_OPENAI_DEPLOYMENT_NAME
+   - The name of your deployed model (e.g., "gpt-4", "gpt-35-turbo")
+   - Find it in Azure Portal > Your OpenAI Resource > Deployments
+
+3. Endpoint is already set to:
+   https://flex-summarization.openai.azure.com/
+
+========================================
+EDIT THE .ENV FILE:
+========================================
+
+Run this command to edit:
+  nano backend/.env
+
+Then update these lines:
+  AZURE_OPENAI_API_KEY=your_actual_key_here
+  AZURE_OPENAI_DEPLOYMENT_NAME=your_deployment_name_here
+
+Save with: Ctrl+X, then Y, then Enter
+
+========================================
